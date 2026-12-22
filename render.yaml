@@ -10,10 +10,10 @@ services:
       - key: NODE_ENV
         value: production
       - key: MONGO_URI
-        value: mongodb+srv://aithorappan_db_user:Gamefornow33@aynflix-admin.u9ngiga.mongodb.net/heimeimage?retryWrites=true&w=majority
+        sync: false  # set in the Render dashboard, never here
       - key: JWT_SECRET
-        value: abukyvtyukv45
+        sync: false  # set in the Render dashboard, never here
       - key: CLIPDROP_API_KEY
-        value: a15c73908e434ac03862a8553fdf272e95cbcf0c5b7fc584b4a61261a491247cf79aef81c334e277598943ce7351560e
+        sync: false  # set in the Render dashboard, never here
       # CLIENT_URL not needed - same domain!
 
